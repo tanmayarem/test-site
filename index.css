@@ -1,0 +1,55 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 80px; 
+    padding: 20px;}
+
+.navbar {
+  width: 100%;
+  background-color: #555;
+  overflow: auto;
+}
+
+.navbar a {
+  float: left;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  width: 25%; 
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: #eee;
+  font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: #0d0d0d;
+}
+
+.page-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr 240px;
+  gap: 24px;
+  padding: 24px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  border: 1px solid #444;
+  padding: 16px;
+  border-radius: 12px;
+}

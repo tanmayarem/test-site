@@ -1,0 +1,133 @@
+<html>
+    <head>
+        <title>
+            Test page setup
+        </title>
+
+        <style>
+            .body {
+                margin: 0;
+                background: #a59797;
+                color: #eee;
+                font-family: sans-serif;
+            }
+
+            .navbar {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 10px;
+                background: #f2e4e4;
+            }
+
+            .page-layout {
+                display: grid;
+                grid-template-columns: 270px 1fr 350px;
+                gap: 15px;
+                padding: 24px;
+            }
+
+            .product-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(180px, 3fr));
+                gap: 12px;
+            }
+
+            .card {
+                border: 1px solid #444;
+                padding: 16px;
+                border-radius: 12px;
+            }
+
+            .info {
+                display: flex;
+                justify-content: space-between;
+                margin-right: 8px;
+            }
+
+            .left-panel { background-color: #fad9d9; }
+            .right-panel { background-color: #fad9d9; }
+
+            .nav-links a {
+                color: #ec9999;
+                text-decoration: none;
+                margin-left: 20px;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <header class="navbar">
+            <img src="https://cdn-icons-png.flaticon.com/512/8377/8377243.png" alt="Logo" style="width: 35px; height: auto;">
+            <input class="search" type="text" placeholder="Search bar">
+            <nav class="nav-links">
+            <a href="#">About us</a> 
+            <a href="#">Contact</a>
+            <a href="#">Sign up</a>
+            <a href="#">Login</a>
+            </nav>
+        </header>
+
+        <main class="page-layout">
+            <aside class="left-panel">
+                <p>Total Items: <span id="total-items">5</span></p>
+            </aside>
+
+            <section class="product-grid">
+                <article class="card" data-price="15.00">
+                    <img src="https://cdn-icons-png.flaticon.com/512/8377/8377243.png" style="width: 65px; height: auto;">
+                    <div class="info">
+                    <span class="name1">Wired Mouse</span>
+                    <span class="price">$15.00</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </article>
+                <article class="card" data-price="25.00">
+                    <img src="https://cdn-icons-png.flaticon.com/512/8377/8377243.png" style="width: 65px; height: auto;">
+                    <div class="info">
+                    <span class="name2">Keyboard</span>
+                    <span class="price">$25.00</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </article>
+                <article class="card" data-price="45.00">
+                    <img src="https://cdn-icons-png.flaticon.com/512/8377/8377243.png" style="width: 65px; height: auto;">
+                    <div class="info">
+                    <span class="name">Headphones</span>
+                    <span class="price">$45.00</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </article>
+                <article class="card" data-price="30.00">
+                    <img src="https://cdn-icons-png.flaticon.com/512/8377/8377243.png" style="width: 65px; height: auto;">
+                    <div class="info">
+                    <span class="name4">camera</span>
+                    <span class="price">$30.00</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </article>
+                <article class="card" data-price="12.99">
+                    <img src="https://cdn-icons-png.flaticon.com/512/8377/8377243.png" style="width: 65px; height: auto;">
+                    <div class="info">
+                    <span class="name5">Mouse Pad</span>
+                    <span class="price">$12.99</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </article>
+            </section>
+
+            <aside class="right-panel">
+                <p>Added Items: <span id="added-items">2</span></p>
+                <ul id="cart-list">
+                    <li data-price="15.00">Mouse — $15.00</li> 
+                    <li data-price="25.00">Keyboard — $25.00</li>
+                </ul>
+                <p>Total Price: $<span id="total-price">0.00</span></p>
+            </aside>
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
+
+
